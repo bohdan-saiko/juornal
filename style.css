@@ -1,0 +1,289 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e0dcd5;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    position: sticky;
+    top: 0;
+    background: yellow;
+    z-index: 500;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #a15824;
+    border-bottom: 2px solid #c9ab90;
+
+    margin-bottom: 12px;
+    padding: 8px 100px;
+}
+
+#add-wrapper {
+    display: flex;
+    gap: 12px;
+
+    height: 100%;
+}
+
+.control {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+}
+
+.input {
+    outline: none;
+    border: 2px solid #ddd4cb;
+    border-radius: 4px;
+
+    padding: 4px;
+    max-height: 28px;
+
+    color: #a88c51;
+}
+
+.inputWrapper {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    background: #ddd4cb;
+    border: 2px solid #ddd4cb;
+    border-radius: 12px;
+
+    padding: 12px 16px;
+}
+
+.custom-file-button {
+    display: inline-block;
+    margin-right: 10px;
+    padding: 2px 12px;
+
+    background-color: #ddd4cb;
+    border-radius: 4px;
+      
+    color: #a15824;
+    font-weight: 600;
+
+    transition: background-color 0.3s;
+
+    cursor: pointer;
+  }
+  
+  .custom-file-button:hover {
+    background: #ffffff;
+  }
+
+img {
+    width: 32px;
+    height: 32px;
+
+    cursor: pointer;
+}
+
+#month-scroller {
+    display: flex;
+    align-items: center;
+    padding-right: 60px;
+
+    color: #ddd4cb;
+    font-size: 24px;
+    gap: 6px;
+}
+
+#month-name {
+    text-align: center;
+
+    min-width: 100px;
+}
+  
+th {
+    text-align: center;
+
+    padding: 8px;
+    border: 2px solid #c9ab90;
+    min-width: 32px;
+
+    color: #e4dbc8;
+    background: #a15824;
+}
+
+.th-black {
+    text-align: center;
+
+    padding: 8px;
+    border: 2px solid #c9ab90;
+    min-width: 32px;
+
+    color: #e4dbc8;
+    background: #5e3213;
+}
+
+td {
+    text-align: center;
+
+    padding: 8px;
+    border: 2px solid #c9ab90;
+    min-width: 32px;
+
+    color: #a15824;
+    font-size: 16px;
+    background: #e4dbc8;
+
+    cursor: pointer;
+}
+
+.td-black {
+    text-align: center;
+
+    padding: 8px;
+    border: 2px solid #c9ab90;
+    min-width: 32px;
+
+    color: #a15824;
+    font-size: 16px;
+    background: #cfc9bb;
+}
+
+.name {
+    min-width: 120px;
+    font-size: 16px;
+    text-align: left;
+}
+
+.header-button {
+    background: #ddd4cb;
+    border: 0px solid #ddd4cb;
+    border-radius: 12px;
+    color: #a15824;
+
+    padding: 10px 18px;
+
+    cursor: pointer;
+    transition-duration: 100ms;
+}
+
+#resume-button {
+    padding: 18px 40px;
+    margin-right: 80px;
+}
+
+#changeControl {
+    margin-right: 60px;
+}
+
+button:hover {
+    background: #ffffff;
+}
+
+button:active {
+    background: #a79d95;
+}
+
+#resume-right {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #ddd4cb;
+}
+
+#file-name {
+    color: #a15824;
+}
+
+/*----------------------------*/
+
+.popup-container {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    border: 2px solid wheat;
+    border-radius: 16px;
+
+    padding: 6px 12px;
+    background: #d9ad73;
+
+    left: 500px;
+    top: 200px;
+}
+
+.left-popup-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    
+    color: #a15824;
+}
+
+.label {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.close {
+    width: 24px;
+    height: 24px;
+    margin-left: auto;
+
+    cursor: pointer;
+}
+
+.input-label {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+}
+
+input[type="radio"] {
+    accent-color: #a15824;
+    width: 14px;
+    height: 14px;
+    cursor: pointer;
+}
+
+.button-wrapper {
+    display: flex;
+    gap: 12px;
+
+    margin-top: 12px;
+}
+
+.popup-button {
+    background: #e2ddd7;
+    border: 0px solid #e2ddd7;
+    border-radius: 4px;
+    color: #a15824;
+
+    padding: 2px 8px;
+
+    cursor: pointer;
+    transition-duration: 100ms;
+}
