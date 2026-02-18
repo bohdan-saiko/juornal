@@ -25,7 +25,7 @@ header {
     align-items: center;
     justify-content: space-between;
 
-    background: #a15824;
+    background: #8f603e;
     border-bottom: 2px solid #c9ab90;
 
     margin-bottom: 12px;
@@ -120,7 +120,7 @@ th {
     min-width: 32px;
 
     color: #e4dbc8;
-    background: #a15824;
+    background: #8f603e;
 }
 
 .th-black {
@@ -141,7 +141,7 @@ td {
     border: 2px solid #c9ab90;
     min-width: 32px;
 
-    color: #a15824;
+    color: #8f603e;
     font-size: 16px;
     background: #e4dbc8;
 
@@ -155,7 +155,7 @@ td {
     border: 2px solid #c9ab90;
     min-width: 32px;
 
-    color: #a15824;
+    color: #8f603e;
     font-size: 16px;
     background: #cfc9bb;
 }
@@ -170,7 +170,7 @@ td {
     background: #ddd4cb;
     border: 0px solid #ddd4cb;
     border-radius: 12px;
-    color: #a15824;
+    color: #8f603e;
 
     padding: 10px 18px;
 
@@ -207,7 +207,7 @@ button:active {
 }
 
 #file-name {
-    color: #a15824;
+    color: #8f603e;
 }
 
 /*----------------------------*/
@@ -233,7 +233,7 @@ button:active {
     flex-direction: column;
     gap: 4px;
     
-    color: #a15824;
+    color: #8f603e;
 }
 
 .label {
@@ -263,7 +263,7 @@ button:active {
 }
 
 input[type="radio"] {
-    accent-color: #a15824;
+    accent-color: #8f603e;
     width: 14px;
     height: 14px;
     cursor: pointer;
@@ -280,7 +280,7 @@ input[type="radio"] {
     background: #e2ddd7;
     border: 0px solid #e2ddd7;
     border-radius: 4px;
-    color: #a15824;
+    color: #8f603e;
 
     padding: 2px 8px;
 
